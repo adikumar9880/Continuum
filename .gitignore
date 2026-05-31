@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.venv/
+venv/
+env/
+pyenv/
+*.egg-info/
+.eggs/
+
+# ML model artifacts (placeholder; real models should be stored in model registry)
+*.pkl
+*.h5
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+
+# Claude Code (local personal settings — not for sharing)
+.claude/settings.local.json
+
+# Coverage
+coverage/
+
+# Misc
+.cache/
+.parcel-cache/
